@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="es-MX">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Barbería El Patrón | Barbería en Cuautitlán Izcalli</title>
+<meta name="description" content="Cortes, fades y arreglo de barba en Cuautitlán Izcalli. Aparta tu lugar por WhatsApp.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>💈</text></svg>">
+<style>
+:root{--p:#b45309;--p2:#1c1917;--bg:#fafaf9;--ink:#1c1917;--muted:#57534e;--card:#fff}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--ink);background:var(--bg);line-height:1.55}
+a{color:inherit}
+.wrap{max-width:1040px;margin:0 auto;padding:0 20px}
+header{position:sticky;top:0;z-index:10;background:rgba(255,255,255,.92);backdrop-filter:blur(8px);border-bottom:1px solid #0000000f}
+header .wrap{display:flex;align-items:center;justify-content:space-between;height:62px;gap:12px}
+.logo{font-weight:800;font-size:1.15rem;text-decoration:none;display:flex;align-items:center;gap:8px}
+.logo span{font-size:1.5rem}
+nav a{text-decoration:none;margin-left:18px;font-weight:600;color:var(--muted);font-size:.95rem}
+nav a:hover{color:var(--p)}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:13px 22px;border-radius:999px;font-weight:700;text-decoration:none;border:0;cursor:pointer;font-size:1rem;transition:transform .15s,box-shadow .15s}
+.btn:hover{transform:translateY(-2px);box-shadow:0 8px 20px #0002}
+.btn svg{width:20px;height:20px}
+.btn-wa{background:#25d366;color:#fff}
+.btn-ghost{background:#fff;color:var(--p);border:2px solid var(--p)}
+.hero{background:linear-gradient(135deg,var(--p),var(--p2));color:#fff;padding:72px 0 84px;position:relative;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:1.3fr 1fr;gap:32px;align-items:center}
+.hero h1{font-size:clamp(2rem,5vw,3.2rem);line-height:1.1;margin-bottom:14px}
+.hero p{font-size:1.15rem;opacity:.95;margin-bottom:26px;max-width:34ch}
+.hero .ctas{display:flex;flex-wrap:wrap;gap:12px}
+.hero .ctas .btn-ghost{background:transparent;color:#fff;border-color:#fff}
+.hero .big{font-size:clamp(6rem,16vw,11rem);text-align:center;filter:drop-shadow(0 12px 24px #0003)}
+.badges{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:18px}
+.badges span{background:#ffffff26;border:1px solid #ffffff4d;padding:5px 12px;border-radius:999px;font-size:.85rem;font-weight:600}
+section{padding:64px 0}
+h2{font-size:clamp(1.6rem,3.5vw,2.2rem);margin-bottom:8px}
+.sub{color:var(--muted);margin-bottom:32px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:18px}
+.card{background:var(--card);border-radius:18px;padding:22px;box-shadow:0 2px 10px #0000000d;border:1px solid #0000000a}
+.card .ic{font-size:2.2rem;margin-bottom:8px}
+.card h3{font-size:1.1rem;margin-bottom:4px}
+.card p{color:var(--muted);font-size:.95rem}
+.price{display:block;margin-top:10px;font-weight:800;color:var(--p);font-size:1.15rem}
+.alt{background:#fff}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:28px;align-items:start}
+table{width:100%;border-collapse:collapse;background:#fff;border-radius:14px;overflow:hidden}
+td{padding:12px 16px;border-bottom:1px solid #0000000d}
+td:last-child{text-align:right;font-weight:600}
+.map{width:100%;height:300px;border:0;border-radius:14px}
+.info p{margin-bottom:8px}
+.quote{font-style:italic}
+.quote b{display:block;font-style:normal;margin-top:10px;color:var(--p)}
+.stars{color:#f59e0b;letter-spacing:2px;margin-bottom:6px}
+.cta-final{background:var(--ink);color:#fff;text-align:center}
+.cta-final p{opacity:.8;margin:8px 0 24px}
+footer{background:#0c0a09;color:#a8a29e;text-align:center;padding:26px 0;font-size:.9rem}
+footer a{color:#fff;font-weight:600}
+.float{position:fixed;right:18px;bottom:18px;width:60px;height:60px;border-radius:50%;background:#25d366;color:#fff;display:grid;place-items:center;box-shadow:0 8px 24px #0004;z-index:20}
+.float svg{width:32px;height:32px}
+@media(max-width:760px){
+  nav{display:none}
+  .hero{padding:48px 0 60px}
+  .hero .wrap,.two{grid-template-columns:1fr}
+  .hero .big{order:-1;font-size:6rem}
+  section{padding:48px 0}
+}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <a class="logo" href="#"><span>💈</span>Barbería El Patrón</a>
+    <nav><a href="#precios">Precios</a><a href="#nosotros">Nosotros</a><a href="#ubicacion">Ubicación</a></nav>
+    <a class="btn btn-wa" style="padding:9px 16px;font-size:.9rem" href="https://wa.me/5215561186521?text=Hola%2C%20quiero%20apartar%20un%20corte%20%F0%9F%92%88" target="_blank" rel="noopener"><svg viewBox="0 0 32 32" aria-hidden="true"><path fill="currentColor" d="M16 3a13 13 0 0 0-11.2 19.6L3 29l6.6-1.7A13 13 0 1 0 16 3zm0 23.7c-2 0-4-.6-5.7-1.6l-.4-.2-3.9 1 1-3.8-.3-.4A10.7 10.7 0 1 1 16 26.7zm5.9-8c-.3-.2-1.9-1-2.2-1-.3-.1-.5-.2-.7.2l-1 1.2c-.2.2-.4.2-.7.1a8.8 8.8 0 0 1-4.4-3.8c-.3-.6.3-.5 1-1.7.1-.2 0-.4 0-.6l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.1 1.1-1.1 2.7s1.2 3.2 1.3 3.4c.2.2 2.3 3.5 5.6 4.9 2.1.9 2.9 1 4 .8.6-.1 1.9-.8 2.2-1.5.3-.8.3-1.4.2-1.5l-.6-.3z"/></svg>Apartar</a>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap">
+    <div>
+      <div class="badges"><span>✂️ Fades y diseños</span><span>🧔 Barba con toalla caliente</span><span>⏱️ Sin esperas con cita</span></div>
+      <h1>El corte que te hace ver bien toda la semana</h1>
+      <p>Barberos con experiencia, buena música y cero filas: aparta tu horario por WhatsApp.</p>
+      <div class="ctas">
+        <a class="btn btn-wa" href="https://wa.me/5215561186521?text=Hola%2C%20quiero%20apartar%20un%20corte%20%F0%9F%92%88" target="_blank" rel="noopener"><svg viewBox="0 0 32 32" aria-hidden="true"><path fill="currentColor" d="M16 3a13 13 0 0 0-11.2 19.6L3 29l6.6-1.7A13 13 0 1 0 16 3zm0 23.7c-2 0-4-.6-5.7-1.6l-.4-.2-3.9 1 1-3.8-.3-.4A10.7 10.7 0 1 1 16 26.7zm5.9-8c-.3-.2-1.9-1-2.2-1-.3-.1-.5-.2-.7.2l-1 1.2c-.2.2-.4.2-.7.1a8.8 8.8 0 0 1-4.4-3.8c-.3-.6.3-.5 1-1.7.1-.2 0-.4 0-.6l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.1 1.1-1.1 2.7s1.2 3.2 1.3 3.4c.2.2 2.3 3.5 5.6 4.9 2.1.9 2.9 1 4 .8.6-.1 1.9-.8 2.2-1.5.3-.8.3-1.4.2-1.5l-.6-.3z"/></svg>Aparta tu lugar</a>
+        <a class="btn btn-ghost" href="#precios">Ver precios</a>
+      </div>
+    </div>
+    <div class="big">💈</div>
+  </div>
+</section>
+
+<section id="precios">
+  <div class="wrap">
+    <h2>Servicios y precios</h2>
+    <p class="sub">Todos los cortes incluyen lavado y peinado.</p>
+    <div class="grid">
+        <div class="card"><div class="ic">✂️</div><h3>Corte clásico</h3><p>Tijera o máquina, a tu gusto.</p><span class="price">$150</span></div>
+        <div class="card"><div class="ic">🔥</div><h3>Fade / Degradado</h3><p>Low, mid o high fade.</p><span class="price">$180</span></div>
+        <div class="card"><div class="ic">🧔</div><h3>Arreglo de barba</h3><p>Perfilado con navaja y toalla caliente.</p><span class="price">$120</span></div>
+        <div class="card"><div class="ic">💎</div><h3>Corte + barba</h3><p>El combo completo.</p><span class="price">$260</span></div>
+        <div class="card"><div class="ic">👦</div><h3>Corte de niño</h3><p>Hasta 12 años.</p><span class="price">$120</span></div>
+        <div class="card"><div class="ic">🎨</div><h3>Diseño / líneas</h3><p>Dale estilo a tu corte.</p><span class="price">Desde $50</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="nosotros" class="alt">
+  <div class="wrap">
+    <h2>¿Por qué El Patrón?</h2>
+    <p class="sub">Más que un corte, un buen rato.</p>
+    <div class="grid">
+        <div class="card"><div class="ic">📅</div><h3>Citas por WhatsApp</h3><p>Llegas y te atendemos, sin esperar.</p></div>
+        <div class="card"><div class="ic">🧴</div><h3>Productos de calidad</h3><p>Ceras, aceites y aftershave profesionales.</p></div>
+        <div class="card"><div class="ic">🎮</div><h3>Ambiente chido</h3><p>Música, futbol en la tele y bebidas.</p></div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>Lo que dicen nuestros clientes</h2>
+    <p class="sub">Opiniones de vecinos de Izcalli.</p>
+    <div class="grid">
+        <div class="card quote"><div class="stars">★★★★★</div>“El mejor fade que me han hecho en Izcalli.”<b>— Kevin A.</b></div>
+        <div class="card quote"><div class="stars">★★★★★</div>“Aparto por WhatsApp y llego directo a la silla. Así sí.”<b>— Óscar L.</b></div>
+        <div class="card quote"><div class="stars">★★★★★</div>“Llevo a mi hijo y salimos los dos bien peinados.”<b>— Rodrigo P.</b></div>
+    </div>
+  </div>
+</section>
+
+<section id="ubicacion" class="alt">
+  <div class="wrap two">
+    <div class="info">
+      <h2>Horario y ubicación</h2>
+      <p class="sub">Cumbria, Cuautitlán Izcalli.</p>
+      <table><tr><td>Lunes a sábado</td><td>10:00 am – 9:00 pm</td></tr><tr><td>Domingo</td><td>10:00 am – 4:00 pm</td></tr></table>
+    </div>
+    <iframe class="map" loading="lazy" title="Mapa" src="https://www.google.com/maps?q=Cumbria%2C%20Cuautitl%C3%A1n%20Izcalli%2C%20Estado%20de%20M%C3%A9xico&output=embed"></iframe>
+  </div>
+</section>
+
+<section class="cta-final">
+  <div class="wrap">
+    <h2>¿Ya toca corte?</h2>
+    <p>Escríbenos y te apartamos tu horario.</p>
+    <a class="btn btn-wa" href="https://wa.me/5215561186521?text=Hola%2C%20quiero%20apartar%20un%20corte%20%F0%9F%92%88" target="_blank" rel="noopener"><svg viewBox="0 0 32 32" aria-hidden="true"><path fill="currentColor" d="M16 3a13 13 0 0 0-11.2 19.6L3 29l6.6-1.7A13 13 0 1 0 16 3zm0 23.7c-2 0-4-.6-5.7-1.6l-.4-.2-3.9 1 1-3.8-.3-.4A10.7 10.7 0 1 1 16 26.7zm5.9-8c-.3-.2-1.9-1-2.2-1-.3-.1-.5-.2-.7.2l-1 1.2c-.2.2-.4.2-.7.1a8.8 8.8 0 0 1-4.4-3.8c-.3-.6.3-.5 1-1.7.1-.2 0-.4 0-.6l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.1 1.1-1.1 2.7s1.2 3.2 1.3 3.4c.2.2 2.3 3.5 5.6 4.9 2.1.9 2.9 1 4 .8.6-.1 1.9-.8 2.2-1.5.3-.8.3-1.4.2-1.5l-.6-.3z"/></svg>Escríbenos por WhatsApp</a>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">© Barbería El Patrón · Cuautitlán Izcalli, Edo. Méx.<br><small>Página de ejemplo. ¿Quieres una así para tu negocio? <a href="../index.html">Ver paquetes</a></small></div>
+</footer>
+
+<a class="float" href="https://wa.me/5215561186521?text=Hola%2C%20quiero%20apartar%20un%20corte%20%F0%9F%92%88" target="_blank" rel="noopener" aria-label="WhatsApp"><svg viewBox="0 0 32 32" aria-hidden="true"><path fill="currentColor" d="M16 3a13 13 0 0 0-11.2 19.6L3 29l6.6-1.7A13 13 0 1 0 16 3zm0 23.7c-2 0-4-.6-5.7-1.6l-.4-.2-3.9 1 1-3.8-.3-.4A10.7 10.7 0 1 1 16 26.7zm5.9-8c-.3-.2-1.9-1-2.2-1-.3-.1-.5-.2-.7.2l-1 1.2c-.2.2-.4.2-.7.1a8.8 8.8 0 0 1-4.4-3.8c-.3-.6.3-.5 1-1.7.1-.2 0-.4 0-.6l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.1 1.1-1.1 2.7s1.2 3.2 1.3 3.4c.2.2 2.3 3.5 5.6 4.9 2.1.9 2.9 1 4 .8.6-.1 1.9-.8 2.2-1.5.3-.8.3-1.4.2-1.5l-.6-.3z"/></svg></a>
+</body>
+</html>

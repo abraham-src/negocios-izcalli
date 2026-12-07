@@ -26,3 +26,12 @@ h1{font-weight:900;line-height:1.05;letter-spacing:-1px}
 .row:last-child{border-bottom:0}
 .row span{font-weight:600}
 .row b{color:#fde047;font-weight:900}
+.nx{display:inline-grid;place-items:center;background:linear-gradient(135deg,#6366f1,#a855f7);color:#fff;border-radius:.3em;width:1.35em;height:1.35em;margin-right:.35em;font-weight:900}
+.pill{display:inline-flex;align-items:center}
+.sis{background:radial-gradient(circle at 85% 8%,#a855f766,transparent 45%),linear-gradient(150deg,#0b1020 0%,#1e1b4b 55%,#3b0764 100%)}
+.term{background:#0b1020cc;border:2px solid #6366f155;border-radius:28px;font-family:Consolas,"Cascadia Mono",monospace;box-shadow:0 0 60px #6366f133}
+.term .dots{display:flex;gap:10px;margin-bottom:18px}.term .dots i{width:16px;height:16px;border-radius:50%;display:block}
+.term .ln{display:flex;justify-content:space-between;gap:20px;align-items:center}
+.term .ln span{color:#e2e8f0}.term .ln span::before{content:"+ ";color:#22c55e}
+.term .ln em{font-style:normal;color:#a5b4fc;font-family:"Segoe UI",sans-serif;font-weight:600}
+.cot{color:#fde047;font-weight:900}

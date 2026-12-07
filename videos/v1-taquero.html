@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="es-MX"><head><meta charset="UTF-8"><title>V1 Taquero sin Google</title>
+<link rel="stylesheet" href="lib.css">
+<style>
+body{background:linear-gradient(160deg,#7c2d12,#c2410c 45%,#f59e0b)}
+.res{padding:30px;border-bottom:2px solid #eee}
+.res h4{font-size:36px;color:#1a0dab}.res p{font-size:26px;color:#555}
+.stars{color:#f59e0b;font-size:30px}
+.srch{background:#f1f3f4;margin:30px;border-radius:999px;padding:22px 34px;font-size:34px;color:#333}
+.nf{font-size:120px;color:#ef4444;font-weight:900;-webkit-text-stroke:0}
+.demo{height:100%;background:linear-gradient(135deg,#c2410c,#f59e0b);color:#fff;padding:40px;display:flex;flex-direction:column;gap:22px}
+.demo .t{font-size:54px;font-weight:900;line-height:1.05}
+.demo .b{background:#25d366;border-radius:999px;padding:18px 26px;font-size:32px;font-weight:800;align-self:flex-start}
+.demo .it{background:#fff;color:#111;border-radius:20px;padding:18px 22px;font-size:30px;display:flex;justify-content:space-between}
+</style></head>
+<body>
+<div class="brand"><b>N</b>Nexo Digital MX</div>
+
+<section class="sc" data-in="0" data-out="3.6">
+  <div class="cap" data-fx="pop">Viernes, 9 pm.<br><span class="y">Antojo de tacos</span> 🌮</div>
+  <div class="phone" data-fx="up" data-d=".4"><div class="screen">
+    <div class="srch" data-fx="type" data-d=".8" data-dur="1" data-text="🔍 tacos al pastor cerca de mí"></div>
+    <div class="res" data-fx="left" data-d="1.9"><h4>Taquería La Competencia</h4><div class="stars">★★★★★ 4.8</div><p>Ver menú · Pedir por WhatsApp</p></div>
+    <div class="res" data-fx="left" data-d="2.2"><h4>Tacos El Vecino de Enfrente</h4><div class="stars">★★★★☆ 4.5</div><p>Sitio web · Cómo llegar</p></div>
+    <div class="res" data-fx="left" data-d="2.5"><h4>Tacos Otro Que Sí Tiene Página</h4><div class="stars">★★★★☆ 4.4</div><p>Sitio web</p></div>
+  </div></div>
+</section>
+
+<section class="sc" data-in="3.6" data-out="7">
+  <div class="emo" data-fx="shake" data-d=".2">😰</div>
+  <div class="cap" data-fx="pop" data-d=".1">Mientras tanto,<br><span class="y">Don Chuy</span> el taquero:</div>
+  <div class="bubble" data-fx="pop" data-d=".9">"¿Y yo por qué no salgo?"</div>
+  <div class="cap nf" data-fx="pop" data-d="1.8">❌ NO ENCONTRADO</div>
+</section>
+
+<section class="sc" data-in="7" data-out="10.4">
+  <div class="emo md" data-fx="float">🤠</div>
+  <div class="bubble" data-fx="pop" data-d=".2">"Pero si tengo Facebook…<br>bueno, es de mi sobrino 😅"</div>
+  <div class="cap" data-fx="up" data-d="1.4">El sobrino:<br><span class="r">no ha subido nada desde 2019</span> 💀</div>
+</section>
+
+<section class="sc" data-in="10.4" data-out="14">
+  <div class="cap" data-fx="pop"><span class="y">Nexo Digital MX</span><br>al rescate 🦸‍♂️</div>
+  <div class="phone" data-fx="up" data-d=".4"><div class="screen"><div class="demo">
+    <div class="t">Taquería Don Chuy 🌮</div>
+    <div style="font-size:28px">Trompo al carbón · A domicilio</div>
+    <div class="b">💬 Haz tu pedido</div>
+    <div class="it" data-fx="right" data-d="1.2"><span>Al pastor (5)</span><b>$75</b></div>
+    <div class="it" data-fx="right" data-d="1.4"><span>Suadero (5)</span><b>$80</b></div>
+    <div class="it" data-fx="right" data-d="1.6"><span>Gringa</span><b>$65</b></div>
+    <div class="it" data-fx="right" data-d="1.8"><span>📍 Cómo llegar</span><b>→</b></div>
+  </div></div></div>
+</section>
+
+<section class="sc" data-in="14" data-out="18.5">
+  <div class="cap sm" data-fx="pop">Que te encuentren en Google<br>y te pidan por <span class="g">WhatsApp</span></div>
+  <div class="cap" data-fx="pop" data-d=".5">Página web desde<br><span class="y" style="font-size:130px">$1,500</span></div>
+  <div class="chip" data-fx="up" data-d="1">🎁 Te hago la vista previa GRATIS</div>
+  <div class="cta" data-fx="pop" data-d="1.5">💬 55 6118 6521</div>
+  <div class="cap xs" data-fx="up" data-d="2">Etiqueta a ese taquero que lo necesita 👇</div>
+</section>
+
+<div id="progbar"><div id="prog"></div></div>
+<script>window.DUR=18.5</script>
+<script src="lib.js"></script>
+</body></html>

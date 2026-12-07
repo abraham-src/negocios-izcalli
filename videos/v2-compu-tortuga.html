@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="es-MX"><head><meta charset="UTF-8"><title>V2 Compu tortuga</title>
+<link rel="stylesheet" href="lib.css">
+<style>
+body{background:linear-gradient(160deg,#1e1b4b,#312e81 50%,#1d4ed8)}
+.mon{width:820px;background:#111827;border:18px solid #374151;border-radius:30px;padding:50px;box-shadow:0 30px 80px #0008}
+.lb{height:56px;background:#374151;border-radius:999px;overflow:hidden;margin-top:30px}
+.lb i{display:block;height:100%;background:linear-gradient(90deg,#22c55e,#a3e635);width:0}
+.clock{font-size:150px;font-weight:900;font-family:Consolas,monospace;-webkit-text-stroke:0}
+.pct{font-size:60px;font-weight:900;margin-top:16px;font-family:Consolas,monospace}
+.web{position:absolute;font-size:140px;opacity:.85}
+</style></head>
+<body>
+<div class="brand"><b>N</b>Nexo Digital MX</div>
+
+<section class="sc" data-in="0" data-out="3.6">
+  <div class="cap" data-fx="pop">POV: prendes tu compu<br>para <span class="y">"nomás checar un correo"</span></div>
+  <div class="mon" data-fx="up" data-d=".4">
+    <div class="clock y">8:00 am</div>
+    <div class="lb"><i data-fx="bar" data-from="0" data-to="3" data-d=".6" data-dur="3"></i></div>
+    <div class="pct">Cargando… 1%</div>
+  </div>
+  <div class="emo md" data-fx="left" data-d="1.4" data-dur="2">🐢</div>
+</section>
+
+<section class="sc" data-in="3.6" data-out="7.2">
+  <span class="web" style="top:220px;left:40px">🕸️</span><span class="web" style="top:240px;right:40px">🕸️</span>
+  <div class="mon" data-fx="pop">
+    <div class="clock r">8:47 am</div>
+    <div class="lb"><i data-fx="bar" data-from="3" data-to="7" data-dur="3"></i></div>
+    <div class="pct">Cargando… 7%</div>
+  </div>
+  <div class="emo" data-fx="float">💀</div>
+  <div class="cap sm" data-fx="up" data-d=".6">Ya hasta te salió barba 🧔</div>
+</section>
+
+<section class="sc" data-in="7.2" data-out="10.8">
+  <div class="emo md" data-fx="pop">👵</div>
+  <div class="bubble" data-fx="pop" data-d=".4">"Mijo, la compu tiene<br>un virus que se llama<br><span style="color:#dc2626">BARRA DE NO SÉ QUÉ</span>"</div>
+  <div class="cap sm" data-fx="up" data-d="1.6">Y 47 programas que <span class="y">nadie instaló</span> 🤡</div>
+</section>
+
+<section class="sc" data-in="10.8" data-out="14.6">
+  <div class="cap" data-fx="pop">La arreglo <span class="y">a distancia</span><br>sin que salgas de casa 🏠</div>
+  <div class="mon" data-fx="up" data-d=".3">
+    <div class="clock g">¡LISTO!</div>
+    <div class="lb"><i data-fx="bar" data-from="7" data-to="100" data-d=".6" data-dur="1.2"></i></div>
+    <div class="pct">100% 🚀</div>
+  </div>
+  <div class="emo md" data-fx="right" data-d="1.4">🚀</div>
+</section>
+
+<section class="sc" data-in="14.6" data-out="19">
+  <div class="cap sm" data-fx="pop">Soporte técnico remoto</div>
+  <div class="cap" data-fx="pop" data-d=".3">Quitar virus y acelerar<br><span class="y" style="font-size:130px">$300</span></div>
+  <div class="chip" data-fx="up" data-d=".9">⏱️ Atención el mismo día · por AnyDesk</div>
+  <div class="cta" data-fx="pop" data-d="1.4">💬 55 6118 6521</div>
+  <div class="cap xs" data-fx="up" data-d="1.9">Mándaselo a quien tiene la compu tortuga 🐢👇</div>
+</section>
+
+<div id="progbar"><div id="prog"></div></div>
+<script>window.DUR=19</script>
+<script src="lib.js"></script>
+</body></html>

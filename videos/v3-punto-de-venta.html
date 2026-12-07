@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="es-MX"><head><meta charset="UTF-8"><title>V3 Punto de venta (serio)</title>
+<link rel="stylesheet" href="lib.css">
+<style>
+body{background:radial-gradient(circle at 80% 10%,#a855f755,transparent 45%),linear-gradient(160deg,#0b1020,#1e1b4b 55%,#3b0764)}
+.cap{-webkit-text-stroke:0;text-shadow:0 8px 30px #0009}
+.note{background:#fef3c7;color:#44403c;width:720px;border-radius:16px;padding:44px 50px;text-align:left;font-family:"Segoe Print","Comic Sans MS",cursive;font-size:40px;line-height:1.6;transform:rotate(-3deg);box-shadow:0 20px 50px #0007}
+.note s{color:#b91c1c}
+.dash{width:900px;background:#0f172a;border:2px solid #6366f155;border-radius:36px;padding:44px;text-align:left;box-shadow:0 0 80px #6366f133}
+.kpi{display:flex;justify-content:space-between;align-items:center;padding:26px 0;border-bottom:1px solid #ffffff14;font-size:38px}
+.kpi:last-child{border:0}
+.kpi b{font-size:56px;color:#4ade80;font-family:Consolas,monospace}
+.kpi .w{color:#fbbf24}
+.term{font-family:Consolas,monospace;font-size:46px;text-align:left;line-height:1.7}
+.term span{color:#4ade80}
+</style></head>
+<body>
+<div class="brand"><b>N</b>Nexo Digital MX</div>
+
+<section class="sc" data-in="0" data-out="3.8">
+  <div class="cap" data-fx="pop">¿Cuánto vendiste <span class="y">hoy</span>?</div>
+  <div class="note" data-fx="up" data-d=".5">
+    Lunes: 1,250 <s>1,350</s> ¿?<br>
+    Doña Mary me debe 200<br>
+    ¿o eran 300? 🤔<br>
+    Refresco 600ml → se acabó ❗
+  </div>
+</section>
+
+<section class="sc" data-in="3.8" data-out="7">
+  <div class="cap" data-fx="pop">Si no lo sabes en<br><span class="y">3 segundos</span>…</div>
+  <div class="cap" data-fx="up" data-d=".9">estás perdiendo<br><span class="r">dinero</span> sin darte cuenta.</div>
+</section>
+
+<section class="sc" data-in="7" data-out="12.4">
+  <div class="cap sm" data-fx="pop">Con un <span class="y">punto de venta</span>:</div>
+  <div class="dash" data-fx="up" data-d=".3">
+    <div class="kpi"><span>💰 Ventas de hoy</span><b data-fx="count" data-pre="$" data-to="4850" data-d=".8" data-dur="1.6">$0</b></div>
+    <div class="kpi"><span>🧾 Tickets</span><b data-fx="count" data-to="63" data-d="1" data-dur="1.6">0</b></div>
+    <div class="kpi"><span>📦 Por agotarse</span><b class="w" data-fx="pop" data-d="2">Refresco 600ml (4)</b></div>
+    <div class="kpi"><span>💬 Cobro enviado</span><b data-fx="pop" data-d="2.6">Doña Mary ✓</b></div>
+  </div>
+</section>
+
+<section class="sc" data-in="12.4" data-out="16">
+  <div class="cap sm" data-fx="pop">Lo construimos <span class="y">a tu medida</span></div>
+  <div class="term">
+    <div data-fx="left" data-d=".3"><span>+</span> punto-de-venta</div>
+    <div data-fx="left" data-d=".6"><span>+</span> cobranza-whatsapp</div>
+    <div data-fx="left" data-d=".9"><span>+</span> cotizador-pdf</div>
+    <div data-fx="left" data-d="1.2"><span>+</span> menu-qr</div>
+    <div data-fx="left" data-d="1.5"><span>+</span> automatizacion-ia</div>
+  </div>
+</section>
+
+<section class="sc" data-in="16" data-out="20">
+  <div class="cap" data-fx="pop">Si se puede programar,<br><span class="y">lo construimos.</span></div>
+  <div class="chip" data-fx="up" data-d=".5">💬 Cotización sin costo</div>
+  <div class="cta" data-fx="pop" data-d="1">55 6118 6521</div>
+  <div class="cap xs" data-fx="up" data-d="1.5">Nexo Digital MX · Cuautitlán Izcalli</div>
+</section>
+
+<div id="progbar"><div id="prog"></div></div>
+<script>window.DUR=20</script>
+<script src="lib.js"></script>
+</body></html>
